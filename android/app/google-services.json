@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "109956443084",
+    "project_id": "restaurant-order-system-ee49e",
+    "storage_bucket": "restaurant-order-system-ee49e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109956443084:android:244b4700fe320741b80b69",
+        "android_client_info": {
+          "package_name": "com.example.public_web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN2DC_I9vgUO556mwyMY5zv82iI6j0RXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109956443084:android:e776e180bfd57a27b80b69",
+        "android_client_info": {
+          "package_name": "com.restaurant.staffapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN2DC_I9vgUO556mwyMY5zv82iI6j0RXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
